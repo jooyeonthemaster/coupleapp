@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__sequential-thinking__sequentialthinking",
+      "Bash(npx create-expo-app@latest:*)",
+      "Bash(powershell:*)",
+      "Bash(npm install:*)",
+      "Bash(npx expo install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(wc:*)",
+      "Bash(tail:*)",
+      "Bash(head:*)",
+      "Bash(findstr:*)",
+      "WebFetch(domain:supabase.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(npx.cmd:*)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:composio.dev)",
+      "WebFetch(domain:www.answeroverflow.com)",
+      "mcp__supabase__get_project_url",
+      "mcp__supabase__list_tables",
+      "mcp__supabase__execute_sql",
+      "Bash(timeout:*)",
+      "Bash(npx expo start:*)",
+      "Bash(npx expo:*)",
+      "Bash(curl:*)",
+      "Bash(npm ls:*)",
+      "mcp__supabase__get_publishable_keys",
+      "mcp__supabase__get_logs",
+      "mcp__supabase__search_docs",
+      "mcp__supabase__apply_migration",
+      "Bash(ls:*)",
+      "Bash(node -e:*)",
+      "Bash(node:*)",
+      "Bash(git remote add:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
